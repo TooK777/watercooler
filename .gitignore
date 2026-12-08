@@ -1,0 +1,7 @@
+*.db
+*-key.txt
+uploads/
+__pycache__/
+server.log
+lt.log
+*.pyc
